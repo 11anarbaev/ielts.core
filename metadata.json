@@ -1,0 +1,6 @@
+{
+  "name": "IELTS.Core",
+  "description": "Premium AI-powered IELTS preparation platform with intelligent feedback for Speaking and Writing, realistic practice tests, interactive courses, and detailed performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
